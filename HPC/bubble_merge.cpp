@@ -188,3 +188,6 @@ int main()
 
     return 0;
 }
+
+// g++ -fopenmp bubble_merge.cpp -o bubble_merge
+// ./bubble_merge
